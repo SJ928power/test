@@ -1,0 +1,23 @@
+Test Results - 2025/11/08 ���� 23:53:27.07 
+======================================== 
+ 
+[1/4] 检查必要工�?.. 
+[警告] Python 未安装或未在 PATH 中（MkDocs 需要） 
+ 
+[2/4] 构建 C++ 项目... 
+-- Building for: NMake Makefiles
+CMake Error at CMakeLists.txt:6 (project):
+  Running
+
+   'nmake' '-?'
+
+  failed with:
+
+   no such file or directory
+
+
+CMake Error: CMAKE_CXX_COMPILER not set, after EnableLanguage
+-- Configuring incomplete, errors occurred!
+[失败] CMake 配置失败 
+ 
+[3/4] 运行 C++ 测试... 

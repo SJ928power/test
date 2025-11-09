@@ -1,0 +1,84 @@
+# MkDocs Material 配置文件
+site_name: Dictionary 文档
+site_description: 一个现代化的 C++ 字典库文档
+site_author: Dictionary Project
+site_url: https://example.com/dictionary
+
+# 仓库信息（可选）
+# repo_name: your-username/dictionary
+# repo_url: https://github.com/your-username/dictionary
+# edit_uri: edit/main/docs/
+
+# 主题配置
+theme:
+  name: material
+  palette:
+    # 浅色主题
+    - scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: 切换到深色模式
+    # 深色主题
+    - scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: 切换到浅色模式
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.code.annotate
+
+# 插件配置
+plugins:
+  - search:
+      lang: zh
+  - minify:
+      minify_html: true
+
+# Markdown 扩展
+markdown_extensions:
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - attr_list
+  - md_in_html
+  - toc:
+      permalink: true
+
+# 导航配置
+nav:
+  - 首页: index.md
+  - 快速开始: getting-started.md
+  - API 文档:
+    - API 概览: api/overview.md
+    - Dictionary 类: api/dictionary.md
+  - 使用示例:
+    - 基本用法: examples/basic-usage.md
+    - 高级用法: examples/advanced-usage.md
+  - 开发指南:
+    - 构建项目: development/build.md
+    - 运行测试: development/testing.md
+  - 关于: about.md
+
+
+
